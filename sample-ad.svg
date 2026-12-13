@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" width="1200" height="760">
+  <rect width="1200" height="760" fill="#f6f1e8"/>
+  <rect width="690" height="760" fill="#24352c"/>
+  <text x="64" y="92" fill="#e7d7b8" font-family="Georgia, serif" font-size="22" letter-spacing="6">NORTHBEAN</text>
+  <text x="64" y="280" fill="#f6f1e8" font-family="Georgia, serif" font-size="92">The quiet</text>
+  <text x="64" y="380" fill="#f6f1e8" font-family="Georgia, serif" font-size="92">cup.</text>
+  <text x="64" y="470" fill="#d5c6ae" font-family="Georgia, serif" font-size="28">A morning blend with cocoa,</text>
+  <text x="64" y="512" fill="#d5c6ae" font-family="Georgia, serif" font-size="28">brown sugar, and no rush.</text>
+  <text x="64" y="680" fill="#e7d7b8" font-family="Georgia, serif" font-size="20" letter-spacing="3">ROASTED WEEKLY IN SMALL BAGS</text>
+  <circle cx="948" cy="300" r="168" fill="#efe2cf"/>
+  <ellipse cx="948" cy="250" rx="78" ry="28" fill="#4a3428"/>
+  <rect x="886" y="250" width="124" height="150" rx="62" fill="#f7f3ec"/>
+  <rect x="900" y="268" width="96" height="118" rx="48" fill="#8c3d2f"/>
+  <ellipse cx="948" cy="250" rx="62" ry="18" fill="#4a3428"/>
+  <path d="M1010 310c46 8 62 48 48 92" fill="none" stroke="#4a3428" stroke-width="14" stroke-linecap="round"/>
+  <text x="820" y="560" fill="#24352c" font-family="Georgia, serif" font-size="54">$18</text>
+  <text x="930" y="552" fill="#6f675e" font-family="Georgia, serif" font-size="22">/ 12 oz</text>
+  <rect x="820" y="590" width="280" height="72" rx="36" fill="#8c3d2f"/>
+  <text x="960" y="636" fill="#f6f1e8" font-family="Georgia, serif" font-size="28" text-anchor="middle">Order a bag</text>
+</svg>
